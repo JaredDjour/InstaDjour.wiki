@@ -1,4 +1,4 @@
-InstaDjour, an Instagram clone, is a social media application that allows users browse through, like, and comment on other users' photos. Users can follow others to have their photos appear on their content feed.
+InstaDjour, an Instagram clone, is a social media application that allows users to browse through, like, and comment on other users' photos. Users can follow others to have their photos appear on their content feed.
 
 ***
 
