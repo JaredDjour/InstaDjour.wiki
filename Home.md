@@ -51,6 +51,7 @@ Welcome to the InstaDjour wiki!
 | ------------- | ------------- | ---------
 |`id`	|integer	||not null, primary key
 |`user_id`	|integer |not null, foreign key, indexed
+|`comment_id`	|integer |not null, foreign key, indexed
 |`photo_id`	|integer|	not null, foreign key, indexed
 |`created_at`	|string	|not null
 |`updated_at`	|string|not null
@@ -59,6 +60,7 @@ Welcome to the InstaDjour wiki!
 * `photo_id` `references photos`
 * `like` `belongs to a user`
 * `like` `belongs to a photo`
+* `like` `belongs to a comment`
 * index on `[:photo_id, :user_id], unique: true`
 ***
 
@@ -77,6 +79,7 @@ Welcome to the InstaDjour wiki!
 * `photo_id` `references photos`
 * `comment` `belongs to a user`
 * `comment` `belongs to a photo`
+* `comment` `has many likes`
 * index on `user_id`
 * index on `photo_id`
 ***
