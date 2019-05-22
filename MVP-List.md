@@ -6,8 +6,8 @@ InstaDjour, an Instagram clone, is a social media application that allows users 
 ***
 **2. New account creation, login, and guest/demo login (05/29/2019, 2 days)**
 * Users can sign up, sign in, log out
-* Users can use a demo login to try the site
-* Users can only use the site’s features if they are signed up and logged in
+* Users can use a demo login to trial the site
+* Users can only use the site’s features if they are logged in
 ***
 **3. Profile & Posting Photos (05/31/2019, 2 days)**
 * Logged in users can create a profile which will display their username and short ‘bio’
@@ -18,13 +18,15 @@ InstaDjour, an Instagram clone, is a social media application that allows users 
 **4. Likes (06/02/2019, 1 day)**
 * Logged in users can like and unlike posts
 * Logged in users can like and unlike comments
-* Like count is displayed for each post
+* Like count is displayed on each post
+* Like count is displayed on each comment
 ***
 **5. Commenting on Posts (06/03/2019, 1 day)**
 * Logged in users can comment on posts
 * Logged in users can remove their comments
 * Logged in users can see all comments on each post
 * Comment count is displayed on each post
+
 ***
 **6. Following and Photo Feed (06/04/2019, 2 days)**
 * Logged in users can follow other users
