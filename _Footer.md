@@ -1,1 +1,1 @@
-Welcome to feedback
+Feedback is welcomed
