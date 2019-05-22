@@ -45,27 +45,6 @@ Welcome to the InstaDjour wiki!
 ***
 
 
-
-
-## follows
-|column name|	data type|	details
-| ------------- | ------------- | ---------
-|`id`	|integer	|not null, primary key
-|`follower_id`	|integer	|not null, foreign key, indexed
-|`following_id`	|integer	|not null, foreign key, indexed
-|`created_at`	|string	|not null
-|`updated_at`	|string	|not null
-
-* `follower_id` `references users (current user)` 
-* `following_id` `references users (user being followed)` 
-* `follow` `belongs to a follower`
-* `follow` `belongs to a followed-user`
-* index on `[:following_id, :user_id], unique: true`
-***
-
-
-
-
 ## likes
 |column name	|data type	|details
 | ------------- | ------------- | ---------
@@ -99,4 +78,21 @@ Welcome to the InstaDjour wiki!
 * `comment` `belongs to a photo`
 * index on `user_id`
 * index on `photo_id`
+***
+
+
+## follows
+|column name|	data type|	details
+| ------------- | ------------- | ---------
+|`id`	|integer	|not null, primary key
+|`follower_id`	|integer	|not null, foreign key, indexed
+|`following_id`	|integer	|not null, foreign key, indexed
+|`created_at`	|string	|not null
+|`updated_at`	|string	|not null
+
+* `follower_id` `references users (current user)` 
+* `following_id` `references users (user being followed)` 
+* `follow` `belongs to a follower`
+* `follow` `belongs to a followed-user`
+* index on `[:following_id, :user_id], unique: true`
 ***
