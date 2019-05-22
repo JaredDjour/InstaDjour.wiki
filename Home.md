@@ -17,6 +17,7 @@ Welcome to the InstaDjour wiki!
 |`updated_at`	|  datetime	| not null 
 
 * `user` `has many photos`
+* `user` `has many follows`
 * `user` `has many followers through follows`
 * `user` `has many comments`
 * `user` `has many likes`
