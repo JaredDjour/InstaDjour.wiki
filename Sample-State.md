@@ -89,9 +89,6 @@
     }
   },
 
-  ui: {
-      notifications
-  },
   errors: {
     login: ["Incorrect username and/or password"]
   },
