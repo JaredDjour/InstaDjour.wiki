@@ -25,14 +25,14 @@
 + `DELETE /api/posts/:id` - deletes a post
 
 ### `comments`
-+ `POST /api/posts/comments` - adds a comment
-+ `GET /api/posts/comments/:id` - retrieves a specific comment
-+ `DELETE /api/posts/comments/:id` - deletes a comment
++ `POST /api/posts/:id/comments` - adds a comment
++ `GET /api/posts/:id/comments/:id` - retrieves a specific comment
++ `DELETE /api/posts/"id/comments/:id` - deletes a comment
 
 ### `likes`
-+ `POST /api/posts/comments/likes` - likes a post
-+ `DELETE /api/posts/comments/likes` - unlikes a post
++ `POST /api/likes` - likes a post or comment
++ `DELETE /api/likes` - unlikes a post or comment
 
 ### `follows`
-+ `POST /api/users/follows/:id ` - follows a user
-+ `DELETE /api/users/follows/:id` - unfollows a user
++ `POST /api/users/:id/follows/:id ` - follows a user
++ `DELETE /api/users/:id/follows/:id` - unfollows a user
