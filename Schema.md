@@ -16,7 +16,7 @@ Welcome to the InstaDjour wiki!
 |`created_at`	|  datetime	| not null
 |`updated_at`	|  datetime	| not null 
 
-* `user` `has many photos`
+* `user` `has many posts`
 * `user` `has many follows`
 * `user` `has many followers through follows`
 * `user` `has many comments`
@@ -28,20 +28,19 @@ Welcome to the InstaDjour wiki!
 
 
 
-## photos
+## posts
 |column name|data type	|details
 | ------------- | ------------- | ---------
 |`id`	|integer	|not null, primary key
 |`user_id`	|integer	|not null, foreign key, indexed
 |`caption`	|text	
-|`photo_url`	|string	
 |`created_at`	|string	|not null
 |`updated_at`	|string	|not null
 
 * `user_id` `references users` 
-* `photo` `belongs to a user`
-* `photo` `has many likes`
-* `photo` `has many comments`
+* `post` `belongs to a user`
+* `post` `has many likes`
+* `post` `has many comments`
 * index on `user_id`
 ***
 
@@ -52,16 +51,18 @@ Welcome to the InstaDjour wiki!
 |`id`	|integer	||not null, primary key
 |`user_id`	|integer |not null, foreign key, indexed
 |`comment_id`	|integer |not null, foreign key, indexed
-|`photo_id`	|integer|	not null, foreign key, indexed
+|`post_id`	|integer|	not null, foreign key, indexed
 |`created_at`	|string	|not null
 |`updated_at`	|string|not null
+|`likeable_type`| string?| not null(maybe)
+|`likeable_id`| integer| not null, 
 
 * `user_id` `references users`
-* `photo_id` `references photos`
+* `post_id` `references posts`
 * `like` `belongs to a user`
-* `like` `belongs to a photo`
+* `like` `belongs to a post`
 * `like` `belongs to a comment`
-* index on `[:photo_id, :user_id], unique: true`
+* index on `[:user_id, :likeable_type, :likeable_id], unique: true`
 ***
 
 
@@ -70,18 +71,18 @@ Welcome to the InstaDjour wiki!
 | ------------- | ------------- | ---------
 |`id`	|integer	|not null, primary key
 |`user_id`	|integer	|not null, foreign key, indexed
-|`photo_id`	|integer	|not null, foreign key, indexed
+|`post_id`	|integer	|not null, foreign key, indexed
 |`body`	|text	
 |`created_at`	|string	|not null
 |`updated_at`	|string	|not null
 
 * `user_id` `references users`
-* `photo_id` `references photos`
+* `post_id` `references post`
 * `comment` `belongs to a user`
-* `comment` `belongs to a photo`
+* `comment` `belongs to a post`
 * `comment` `has many likes`
 * index on `user_id`
-* index on `photo_id`
+* index on `post_id`
 ***
 
 
