@@ -20,5 +20,6 @@
   + `PostForm`
 + `/posts/:postId`
   + `PostShow`
+    + `AddCommentForm`
 + `/post/:postId/edit`
   + `PostForm`
