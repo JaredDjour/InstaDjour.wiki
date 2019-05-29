@@ -5,18 +5,13 @@
     + `Footer`
 
 + `/`
-  + `root page`
++ `/Login`
+    + `SessionForm`
++ `/Signup`
+    + `SessionForm`
++ `/feed`
   + `PostIndex`
-    +  `SideBarComponent`
     + `PostIndexItem`
-       + `Post`
-       + `PostButtons`
-       + `PostComments`
-       + `AddCommentForm`
-+ `/login`
-  + `UserForm`
-+ `/signup`
-  + `UserForm`
 + `/users/:userId`
   + `UserProfile`
   + `UserProfileIndex`
@@ -26,4 +21,4 @@
 + `/posts/:postId`
   + `PostShow`
 + `/post/:postId/edit`
-  + `PostEditForm`
+  + `PostForm`
