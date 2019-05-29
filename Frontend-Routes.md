@@ -6,12 +6,12 @@
 
 + `/`
   + `root page`
-  + `PhotoIndex`
+  + `PostIndex`
     +  `SideBarComponent`
-    + `PhotoIndexItem`
-       + `Photo`
-       + `PhotoButtons`
-       + `PhotoComments`
+    + `PostIndexItem`
+       + `Post`
+       + `PostButtons`
+       + `PostComments`
        + `AddCommentForm`
 + `/login`
   + `UserForm`
@@ -21,9 +21,9 @@
   + `UserProfile`
   + `UserProfileIndex`
     + `UserProfileIndexItem`
-+ `/photo/new`
-  + `PhotoForm`
-+ `/photos/:photoId`
-  + `PhotoShow`
-+ `/photos/:photoId/edit`
-  + `PhotoEditForm`
++ `/post/new`
+  + `PostForm`
++ `/posts/:postId`
+  + `PostShow`
++ `/post/:postId/edit`
+  + `PostEditForm`
