@@ -5,6 +5,8 @@
     + `Footer`
 
 + `/`
+   + If Logged in show feed
+   + If logged out show signup form container
 + `/Login`
     + `SessionForm`
 + `/Signup`
