@@ -5,15 +5,14 @@
     + `Footer`
 
 + `/`
-   + If Logged in show feed
+   + If Logged in show feed:
+      + `PostIndex`
+         + `PostIndexItem`
    + If logged out show signup form container
 + `/Login`
     + `SessionForm`
 + `/Signup`
     + `SessionForm`
-+ `/feed`
-  + `PostIndex`
-    + `PostIndexItem`
 + `/users/:userId`
   + `UserProfile`
   + `UserProfileIndex`
