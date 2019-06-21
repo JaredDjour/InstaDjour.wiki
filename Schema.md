@@ -46,6 +46,26 @@ Welcome to the InstaDjour wiki!
 ***
 
 
+## comments
+|column name	|data type	|details
+| ------------- | ------------- | ---------
+|`id`	|integer	|not null, primary key
+|`user_id`	|integer	|not null, foreign key, indexed
+|`post_id`	|integer	|not null, foreign key, indexed
+|`body`	|text	
+|`created_at`	|string	|not null
+|`updated_at`	|string	|not null
+
+* `user_id` `references users`
+* `post_id` `references post`
+* `comment` `belongs to a user`
+* `comment` `belongs to a post`
+* `comment` `has many likes`
+* index on `user_id`
+* index on `post_id`
+***
+
+
 ## likes
 |column name	|data type	|details
 | ------------- | ------------- | ---------
@@ -66,25 +86,6 @@ Welcome to the InstaDjour wiki!
 * index on `[:user_id, :likeable_type, :likeable_id], unique: true`
 ***
 
-
-## comments
-|column name	|data type	|details
-| ------------- | ------------- | ---------
-|`id`	|integer	|not null, primary key
-|`user_id`	|integer	|not null, foreign key, indexed
-|`post_id`	|integer	|not null, foreign key, indexed
-|`body`	|text	
-|`created_at`	|string	|not null
-|`updated_at`	|string	|not null
-
-* `user_id` `references users`
-* `post_id` `references post`
-* `comment` `belongs to a user`
-* `comment` `belongs to a post`
-* `comment` `has many likes`
-* index on `user_id`
-* index on `post_id`
-***
 
 
 ## follows
