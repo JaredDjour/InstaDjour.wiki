@@ -71,18 +71,17 @@ Welcome to the InstaDjour wiki!
 | ------------- | ------------- | ---------
 |`id`	|integer	||not null, primary key
 |`user_id`	|integer |not null, foreign key, indexed
-|`comment_id`	|integer |not null, foreign key, indexed
-|`post_id`	|integer|	not null, foreign key, indexed
+|`likeable_type`| string| not null(maybe)
+|`likeable_id`| integer| not null
 |`created_at`	|string	|not null
-|`updated_at`	|string|not null
-|`likeable_type`| string?| not null(maybe)
-|`likeable_id`| integer| not null, 
+|`updated_at`	|string|not null 
 
 * `user_id` `references users`
 * `post_id` `references posts`
 * `like` `belongs to a user`
 * `like` `belongs to a post`
 * `like` `belongs to a comment`
+* `likeable_id` `acts as both post_id and comment_id`
 * index on `[:user_id, :likeable_type, :likeable_id], unique: true`
 ***
 
